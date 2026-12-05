@@ -1162,7 +1162,7 @@ a { color: inherit; text-decoration: none; }
 
   /* experience */
   .role { grid-template-columns: 1fr; gap: 18px; }
-  .role__meta { position: static; flex-direction: row; align-items: baseline; gap: 14px; }
+  .role__meta { position: static; gap: 6px; }
 
   /* studio — smaller scatter, drop the densest pics so the heading stays readable */
   .studio { min-height: 100vh; }
